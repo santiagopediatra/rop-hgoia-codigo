@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Para citar el código del estudio, utilice los siguientes datos."
+type: software
+title: "Retinopatía del prematuro en el HGOIA: análisis en R de la cobertura del tamizaje"
+authors:
+  - family-names: Vasco-Morales
+    given-names: Santiago
+  - family-names: Oliva-Velasco
+    given-names: Verónica
+  - family-names: Medina-Poma
+    given-names: Sandra
+  - family-names: Jerez-Campoverde
+    given-names: Valeria
+  - family-names: Toapanta-Pinta
+    given-names: Paola
+repository-code: "https://github.com/santiagopediatra/rop-hgoia-codigo"
+version: "1.0.0"
