@@ -1,0 +1,10 @@
+*
+!*/
+!*.R
+!/.gitignore
+!/.here
+!/README.md
+!/CITATION.cff
+!/LICENSE
+/auditoria_rop_v2/data_frozen/
+/auditoria_rop_v2/salidas_v2/
