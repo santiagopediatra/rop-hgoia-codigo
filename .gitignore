@@ -8,3 +8,10 @@
 !/LICENSE
 /auditoria_rop_v2/data_frozen/
 /auditoria_rop_v2/salidas_v2/
+!/METODOS.md
+!/diccionario_variables.csv
+!/versiones.tsv
+/data_raw/
+/depuracion/
+/auditoria_rop_v2/salidas*/
+/auditoria_rop_v2/.auditoria-*/

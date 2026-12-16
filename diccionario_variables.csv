@@ -1,0 +1,75 @@
+variable,tipo,definicion
+id_rn,character,Identificador consecutivo del neonato en esta auditoría
+n_consultas,integer,Consultas asignadas al neonato
+rop_cualquier_ojo,integer,"1 si alguna consulta tiene ROP, 0 si todas son clasificables sin ROP"
+estadio_max,numeric,Estadio del ojo más grave entre las consultas con ROP
+zona_min,numeric,"Zona del ojo más grave, con desempate por zona menor"
+plus,logical,"Plus del ojo más grave, con desempate por presencia de plus"
+agresiva,logical,ROP agresiva en el ojo más grave
+rop_tipo1,logical,Algún ojo cumple la definición especificada de tipo 1 en alguna consulta
+z3plus,logical,Algún ojo con ROP en zona 3 con plus
+z3e3plus,logical,Algún ojo con ROP en zona 3 estadio 3 con plus
+bilateral,logical,Ambos ojos con ROP en una misma consulta
+tratamiento_registrado,logical,"Avastin, láser o vitrectomía en alguna consulta"
+modalidad,character,Modalidad registrada en el conjunto de consultas
+dias_oxigeno_max,numeric,Máximo de días de oxígeno. Descriptiva. NO USAR COMO EXPOSICIÓN
+dias_hospitalizacion_max,numeric,Máximo de días de hospitalización. Descriptiva. NO USAR COMO EXPOSICIÓN
+pma_primer_exam,numeric,"Menor edad posmenstrual registrada, en semanas"
+pma_dx_rop,numeric,"Menor edad posmenstrual de las consultas con ROP, en semanas"
+indic_tto_hgoia,logical,Tipo 1 o zona 3 estadio 3 con plus
+tto_fuera_protocolo,logical,Tratamiento registrado sin indicación HGOIA según los datos
+indic_tto_sens,logical,Indicación HGOIA tras cambiar zona 3 con plus a zona 2
+tto_fuera_sens,logical,Tratamiento sin indicación en el escenario de sensibilidad
+flag_conflicto_eg,logical,Valores observados discordantes para eg
+flag_conflicto_peso,logical,Valores observados discordantes para peso
+flag_conflicto_fn,logical,Valores observados discordantes para fn
+flag_conflicto_apgar_1,logical,Valores observados discordantes para apgar_1
+flag_conflicto_apgar_5,logical,Valores observados discordantes para apgar_5
+flag_conflicto_gestas,logical,Valores observados discordantes para gestas
+flag_conflicto_edad_materna,logical,Valores observados discordantes para edad_materna
+flag_conflicto_parto_vaginal_limpia,logical,Valores observados discordantes para parto_vaginal_limpia
+flag_conflicto_cesarea_limpia,logical,Valores observados discordantes para cesarea_limpia
+flag_conflicto_rpm_6h_limpia,logical,Valores observados discordantes para rpm_6h_limpia
+flag_conflicto_sfa_limpia,logical,Valores observados discordantes para sfa_limpia
+flag_conflicto_preeclampsia_limpia,logical,Valores observados discordantes para preeclampsia_limpia
+flag_conflicto_apnea_limpia,logical,Valores observados discordantes para apnea_limpia
+flag_conflicto_ecn_limpia,logical,Valores observados discordantes para ecn_limpia
+flag_conflicto_emh_limpia,logical,Valores observados discordantes para emh_limpia
+flag_conflicto_sdr_limpia,logical,Valores observados discordantes para sdr_limpia
+flag_conflicto_pca_limpia,logical,Valores observados discordantes para pca_limpia
+flag_conflicto_sepsis_limpia,logical,Valores observados discordantes para sepsis_limpia
+flag_conflicto_hto_menor_30_limpia,logical,Valores observados discordantes para hto_menor_30_limpia
+flag_conflicto_hto_menor_20_limpia,logical,Valores observados discordantes para hto_menor_20_limpia
+flag_conflicto_hiv_limpia,logical,Valores observados discordantes para hiv_limpia
+flag_conflicto_transfusion_limpia,logical,Valores observados discordantes para transfusion_limpia
+eg,numeric,Edad gestacional al nacer en semanas decimales
+peso,numeric,Peso al nacer en gramos
+fn,Date,Fecha de nacimiento por moda de las consultas
+apgar_1,numeric,Apgar al minuto
+apgar_5,numeric,Apgar a los cinco minutos
+gestas,numeric,Número de gestas registrado
+edad_materna,numeric,Edad materna registrada
+parto_vaginal_limpia,character,parto_vaginal normalizada por moda de las consultas
+cesarea_limpia,character,cesarea normalizada por moda de las consultas
+rpm_6h_limpia,character,rpm_6h normalizada por moda de las consultas
+sfa_limpia,character,sfa normalizada por moda de las consultas
+preeclampsia_limpia,character,preeclampsia normalizada por moda de las consultas
+apnea_limpia,character,apnea normalizada por moda de las consultas
+ecn_limpia,character,ecn normalizada por moda de las consultas
+emh_limpia,character,emh normalizada por moda de las consultas
+sdr_limpia,character,sdr normalizada por moda de las consultas
+pca_limpia,character,pca normalizada por moda de las consultas
+sepsis_limpia,character,sepsis normalizada por moda de las consultas
+hto_menor_30_limpia,character,hto_menor_30 normalizada por moda de las consultas
+hto_menor_20_limpia,character,hto_menor_20 normalizada por moda de las consultas
+hiv_limpia,character,hiv normalizada por moda de las consultas
+transfusion_limpia,character,transfusion normalizada por moda de las consultas
+peso_100g,numeric,Peso al nacer por cada 100 gramos
+grupo_eg,factor,"Edad gestacional agrupada por los cortes 28, 32 y 37 semanas"
+grupo_peso,factor,"Peso agrupado por los cortes históricos 1000, 1250, 1500, 1750 y 2000 g"
+inicio_tamizaje,Date,Fecha de nacimiento más 28 días
+en_estudio,logical,"Inicio de tamizaje hasta el 30-jun-2024, inclusive (periodo autorizado)"
+pob_criterios,logical,"En ventana, EG menor de 37 semanas, desenlace ROP clasificable y ambos ojos evaluables"
+resp_limpia,character,"SI si EMH o SDR es SI, NO si ambas son NO"
+n_conflictos_fijos,numeric,Número de variables fijas con valores observados distintos
+flag_verificar_eg_peso,logical,EG o peso con valores observados distintos entre consultas del neonato

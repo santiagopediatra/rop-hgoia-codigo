@@ -22,3 +22,19 @@ Rscript auditoria_rop_v2/maestro_v2.R
 ```
 
 Los pasos 04 a 09 generan tablas, figuras y un informe en salidas_v2. Los datos, las correcciones y los resultados individuales quedan fuera del repositorio. Mantenga bajo acceso restringido las salidas, el ZIP generado y los registros de consola porque contienen información individual.
+
+## Regenerar las bases corregidas y los dos archivos de control
+
+Como alternativa a usar los archivos ya corregidos, ejecute primero el siguiente paso sobre copias privadas de las cuatro bases congeladas. Consulte los [insumos y controles](METODOS.md) antes de comenzar.
+
+```sh
+Rscript auditoria_rop_v2/00_correcciones_post_congelamiento.R
+Rscript auditoria_rop_v2/maestro_v2.R
+```
+
+El script histórico `maestro.R` audita versiones de Excel y queda fuera de esta secuencia. El Excel que originó la cohorte validada no se conservó. Las versiones posteriores no permiten reconstruirla con exactitud.
+
+- [Métodos, procedencia de los datos y límites de reproducción](METODOS.md)
+- [Diccionario de las 74 variables de la base analítica](diccionario_variables.csv)
+- [Versiones de los paquetes del entorno de verificación](versiones.tsv)
+- [Cómo citar el software](CITATION.cff)
